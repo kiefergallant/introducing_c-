@@ -1,3 +1,7 @@
+#include <iostream>
+
+
+
 /*
 -------------------------------------CHAPTER 2-----------------------------------------
 
@@ -28,5 +32,13 @@ const int an_immutable_number{456};
 
 int main()
 {
+  std::cout << "Please enter a number \n";
+
   int number{};
+
+  std::cin >> number;
+
+  std::cout << number << "\n";
+
+  return 0;
 }
